@@ -111,7 +111,9 @@
  }
 
  function show_saved_data(){
-     JSON.parse(localStorage.getItem("saved_data")).forEach(x => {
+     let data = localStorage.getItem("saved_data");
+     if(data == null) return;
+     JSON.parse(data).forEach(x => {
          let el = document.getElementById(x.key);
          if(el != null){
          if(el.type == "checkbox" )

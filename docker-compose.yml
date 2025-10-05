@@ -60,6 +60,6 @@ networks:
       com.docker.network.bridge.gateway_mode_ipv6: 'routed'
     ipam:
       driver: default
-      config: 
-        - subnet: 1111:2222:3333:4444::/64
-          gateway: 1111:2222:3333:4444::1
+      config:
+        - subnet: 2a01:d0:a6c9:3161::/64
+          gateway: 2a01:d0:a6c9:3161::1

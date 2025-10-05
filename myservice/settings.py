@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-*1olz(siuurb*vpn_eo9(y%_cvp@zt1mj_^j!e*2j)4^qby#i#'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = []
 
@@ -48,6 +48,11 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+]
+
+CSRF_TRUSTED_ORIGINS = [
+    'https://shop.sudohub.dev',
+    'http://2a01:d0:a6c9:3161::2:80'
 ]
 
 ROOT_URLCONF = 'myservice.urls'
@@ -138,7 +143,7 @@ CACHES = {
 }
 
 
-ALLOWED_HOSTS = ['26.148.162.209','192.168.50.104','26.148.162.209','shop.sudohub.dev',  'localhost', '127.0.0.1', '195.12.56.83', '192.168.0.208']
+ALLOWED_HOSTS = ['26.148.162.209','192.168.50.104','26.148.162.209','shop.sudohub.dev', '[2a01:d0:a6c9:3161::2]','[2a01:d0:a6c9:3161::2]:80','localhost', '127.0.0.1', '195.12.56.83', '192.168.0.208']
 
 EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
 EMAIL_HOST = 'smtp.gmail.com'
